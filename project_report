@@ -1,0 +1,23 @@
+Student Attendance Tracker
+About the Project
+The Student Attendance Tracker is a simple C programming project designed to record and manage student attendance. It helps maintain attendance details in an organized way.
+Objectives
+To record student attendance.
+To manage student details.
+To calculate attendance percentage.
+To make attendance tracking simple and efficient.
+Features
+Enter student details.
+Mark students as Present or Absent.
+View attendance records.
+Calculate attendance percentage.
+Technologies Used
+Programming Language: C
+Concepts: Structures, Arrays, Loops, Conditional Statements and Functions.
+How It Works
+Enter the student details.
+Mark attendance as Present or Absent.
+Store and display attendance records.
+Calculate the attendance percentage.
+Purpose
+This project helps improve basic C programming skills and demonstrates how programming can be used to solve real-world problems.
